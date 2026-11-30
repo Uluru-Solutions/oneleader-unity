@@ -1,0 +1,13 @@
+{
+  "name": "cloud.oneleader.sdk",
+  "version": "0.1.0",
+  "displayName": "OneLeader",
+  "description": "Client for the OneLeader leaderboard API: anonymous players, scores and leaderboards.",
+  "unity": "2021.3",
+  "documentationUrl": "https://oneleader.cloud",
+  "license": "MIT",
+  "author": { "name": "Uluru Solutions", "url": "https://oneleader.cloud" },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  }
+}
